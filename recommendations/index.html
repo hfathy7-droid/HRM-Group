@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:," />
+<title>كتب وأدوات بنرشحها | HRM Group</title>
+<meta name="description" content="ترشيحات هشام فتحي من HRM Group: كتب قرأها وأثّرت فيه، وأدوات عملية، بروابط شراء من أمازون مصر." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  /* HRM Group identity, matched to hrmgroupco.com */
+  :root{
+    --navy:#0a2a4a; --navy-2:#061e36; --navy-3:#0e3a66;
+    --blue:#1273c8; --blue-bright:#2b9be8; --cyan:#00b4d8; --cyan-soft:#e8f7fb;
+    --ink:#122636; --muted:#5b6e80; --line:#dde8f1; --bg:#f4f8fb; --white:#fff;
+    --amber-bg:#fff7e6; --amber-line:#f0d9a0; --amber-ink:#6b4e00;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(10,42,74,.10);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; font-family:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+    color:var(--ink); background:var(--white); line-height:1.75; font-size:17px;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{line-height:1.35;margin:0;font-weight:700}
+  p{margin:0}
+  .wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+  .latin{direction:ltr;unicode-bidi:isolate}
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);
+    backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+  }
+  .header-in{display:flex;align-items:center;gap:14px;padding:12px 0}
+  .brand{display:flex;align-items:center;gap:12px;min-height:44px}
+  .brand-mark{
+    width:44px;height:44px;border-radius:12px;flex-shrink:0;
+    background:linear-gradient(135deg,var(--navy),var(--blue));
+    color:#fff;font-weight:700;font-size:1.35rem;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .brand-name{display:block;font-size:1.15rem;font-weight:700;color:var(--navy);line-height:1.2}
+  .brand-tag{display:block;font-size:.72rem;color:var(--muted);line-height:1.3}
+  .lang-btn{
+    margin-inline-start:auto;border:1px solid var(--line);background:#fff;border-radius:10px;
+    padding:8px 16px;font:inherit;font-weight:600;font-size:.92rem;cursor:pointer;
+    min-height:44px;min-width:64px;color:var(--navy);white-space:nowrap;flex-shrink:0;
+  }
+  .lang-btn:hover{border-color:var(--blue);color:var(--blue)}
+  .lang-btn:focus-visible,a:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:linear-gradient(135deg,var(--navy-2) 0%,var(--navy) 55%,var(--navy-3) 100%);
+  }
+  .hero-shape{position:absolute;pointer-events:none}
+  .shape-tri{
+    width:300px;height:300px;top:-90px;inset-inline-end:-70px;opacity:.14;
+    background:linear-gradient(135deg,#d7dde8,#98a2b3);
+    clip-path:polygon(100% 0,100% 100%,0 100%);
+  }
+  .shape-block{
+    width:130px;height:170px;bottom:-60px;inset-inline-start:8%;opacity:.20;border-radius:16px;
+    background:linear-gradient(160deg,var(--cyan),var(--blue-bright));
+    clip-path:polygon(28% 0,100% 0,100% 100%,0 100%,0 18%);
+  }
+  .hero-in{position:relative;padding:56px 0 64px}
+  .hero-eyebrow{
+    display:inline-flex;align-items:center;gap:10px;font-weight:600;color:#9fd8f2;
+    font-size:.98rem;margin-bottom:14px;
+  }
+  .hero-eyebrow::before{content:"";width:34px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--cyan),var(--blue-bright))}
+  .hero h1{font-size:clamp(2rem,5vw,3.1rem);letter-spacing:-.5px}
+  .hero h1 .accent{background:linear-gradient(90deg,#4fc3f7,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero-sub{margin-top:16px;font-size:1.1rem;color:#d3e5f4;max-width:36em}
+
+  /* ---------- disclosure ---------- */
+  .disclosure{
+    margin-top:-30px;position:relative;z-index:2;
+    background:var(--amber-bg);border:1.5px solid var(--amber-line);border-radius:var(--radius);
+    padding:18px 22px;display:flex;gap:14px;align-items:flex-start;
+    box-shadow:var(--shadow);
+  }
+  .disclosure svg{flex-shrink:0;margin-top:4px;color:var(--amber-ink)}
+  .disclosure p{color:var(--amber-ink);font-weight:600;font-size:1.02rem}
+  .disclosure .d-label{font-weight:700}
+
+  /* ---------- sections & cards ---------- */
+  section{padding:44px 0 8px}
+  .sec-head{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+  .sec-head h2{font-size:1.6rem;color:var(--navy)}
+  .sec-head::after{content:"";flex:1;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--line),transparent)}
+  [dir="ltr"] .sec-head::after{background:linear-gradient(270deg,var(--line),transparent)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:22px}
+  .card{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  }
+  .card-visual{
+    min-height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    text-align:center;padding:28px 24px;color:#fff;position:relative;overflow:hidden;
+  }
+  .card-visual::after{
+    content:"";position:absolute;width:220px;height:220px;border-radius:50%;
+    background:rgba(255,255,255,.10);top:-110px;inset-inline-end:-70px;
+  }
+  .visual-book-1{background:linear-gradient(150deg,var(--navy-2),var(--navy-3) 70%,var(--blue))}
+  .visual-book-2{background:linear-gradient(150deg,#123a5e,var(--blue) 65%,var(--cyan))}
+  .visual-tool{background:linear-gradient(150deg,var(--navy-3),var(--blue-bright) 60%,var(--cyan))}
+  .card-visual .v-kicker{font-size:.82rem;font-weight:600;letter-spacing:.4px;color:#bfe6f7;position:relative;z-index:1}
+  .card-visual .v-title{font-size:1.55rem;font-weight:700;line-height:1.45;margin-top:8px;position:relative;z-index:1}
+  .card-visual .v-sub{font-size:.95rem;color:#d3e5f4;margin-top:6px;position:relative;z-index:1}
+  .lcd{
+    position:relative;z-index:1;margin-top:16px;direction:ltr;
+    background:#dcebc4;color:#1d2b12;border:4px solid rgba(6,30,54,.85);border-radius:12px;
+    font-weight:700;font-size:1.7rem;line-height:1.2;padding:4px 22px;letter-spacing:1px;
+    font-variant-numeric:tabular-nums;
+  }
+  .card-body{padding:22px 22px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+  .card-body h3{font-size:1.22rem;color:var(--navy)}
+  .card-meta{color:var(--muted);font-size:.94rem;margin-top:-6px}
+  .takeaway{color:var(--ink)}
+  .takeaway .t-label{font-weight:700;color:var(--blue)}
+  .price{
+    background:var(--bg);border:1px solid var(--line);border-radius:12px;
+    padding:10px 14px;font-size:.94rem;color:var(--muted);
+  }
+  .price b{color:var(--navy);font-size:1.05rem}
+  .btn{
+    margin-top:auto;display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    padding:13px 26px;border-radius:12px;font-weight:700;font-size:1rem;min-height:52px;
+    background:linear-gradient(120deg,var(--blue),var(--cyan));color:#fff;
+    box-shadow:0 10px 24px rgba(0,150,200,.30);text-align:center;
+    transition:box-shadow .15s,transform .15s;
+  }
+  .btn:hover{box-shadow:0 14px 30px rgba(0,150,200,.42)}
+  .btn:active{transform:translateY(1px)}
+  .btn svg{flex-shrink:0}
+  [dir="rtl"] .btn svg{transform:scaleX(-1)}
+
+  /* ---------- footer ---------- */
+  footer{margin-top:56px;background:var(--navy-2);color:#cfe3f5;padding:36px 0 40px}
+  footer .f-name{color:#fff;font-weight:700;font-size:1.1rem}
+  footer p{margin-top:8px;font-size:.94rem;max-width:44em}
+  footer a{color:#9fd8f2;font-weight:600;display:inline-block;padding:6px 0;min-height:36px}
+  footer a:hover{color:#fff}
+
+  @media (max-width:560px){
+    .hero-in{padding:42px 0 54px}
+    .disclosure{padding:16px 18px}
+    section{padding-top:36px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .btn{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="https://www.hrmgroupco.com/" aria-label="HRM Group">
+      <span class="brand-mark" aria-hidden="true">H</span>
+      <span>
+        <span class="brand-name">HRM Group</span>
+        <span class="brand-tag" data-ar="اتش ار ام جروب — القاهرة، مصر" data-en="Consulting · Development · Design · Marketing">اتش ار ام جروب — القاهرة، مصر</span>
+      </span>
+    </a>
+    <button class="lang-btn" id="langToggle" type="button" aria-label="Switch to English">English</button>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-shape shape-tri" aria-hidden="true"></div>
+  <div class="hero-shape shape-block" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <p class="hero-eyebrow" data-ar="ترشيحات هشام فتحي" data-en="Picks by Hesham Fathy">ترشيحات هشام فتحي</p>
+    <h1>
+      <span data-ar="كتب وأدوات" data-en="Books &amp; Tools">كتب وأدوات</span>
+      <span class="accent" data-ar="بنرشحها" data-en="We Recommend">بنرشحها</span>
+    </h1>
+    <p class="hero-sub" data-ar="كتب قرأتها وفضلت فكرتها معايا، وأدوات عملية شايفها تستاهل. كل ترشيح هنا وراه سبب واضح هتلاقيه مكتوب جنبه."
+       data-en="Books I have read whose ideas stayed with me, and practical tools I believe are worth it. Every pick here comes with the reason behind it, written next to it.">كتب قرأتها وفضلت فكرتها معايا، وأدوات عملية شايفها تستاهل. كل ترشيح هنا وراه سبب واضح هتلاقيه مكتوب جنبه.</p>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <!-- Disclosure: keep this at the TOP, before any affiliate link. -->
+  <div class="disclosure" role="note">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+    <p>
+      <span class="d-label" data-ar="روابط مدفوعة:" data-en="Paid links:">روابط مدفوعة:</span>
+      <span data-ar="بصفتي مشارك لأمازون، فإنني أكسب من عمليات الشراء المؤهلة، من غير أي تكلفة إضافية عليك."
+            data-en="As an Amazon Associate, I earn from qualifying purchases, at no extra cost to you.">بصفتي مشارك لأمازون، فإنني أكسب من عمليات الشراء المؤهلة، من غير أي تكلفة إضافية عليك.</span>
+    </p>
+  </div>
+
+  <!-- ===== Section: Books / كتب =====
+       To add a future book: copy one <article class="card"> block below,
+       change the texts (keep both data-ar and data-en), the price line,
+       and the Amazon link (keep ?tag=hrmgroup-21 and the rel attributes). -->
+  <section aria-labelledby="books-title">
+    <div class="sec-head"><h2 id="books-title" data-ar="كتب" data-en="Books">كتب</h2></div>
+    <div class="grid">
+
+      <article class="card">
+        <div class="card-visual visual-book-1">
+          <span class="v-kicker" data-ar="كتاب في المال والأعمال" data-en="Money &amp; business book">كتاب في المال والأعمال</span>
+          <span class="v-title" data-ar="الأب الغني الأب الفقير" data-en="Rich Dad Poor Dad">الأب الغني الأب الفقير</span>
+          <span class="v-sub" data-ar="النسخة العربية" data-en="Arabic edition">النسخة العربية</span>
+        </div>
+        <div class="card-body">
+          <h3 data-ar="«الأب الغني الأب الفقير»" data-en="“Rich Dad Poor Dad”">«الأب الغني الأب الفقير»</h3>
+          <p class="takeaway">
+            <span class="t-label" data-ar="الفكرة اللي فضلت معايا:" data-en="The idea that stayed with me:">الفكرة اللي فضلت معايا:</span>
+            <span data-ar="ما تربطش نفسك بوظيفة تستنى مرتبها شهر بشهر، وحط فلوسك في أصل يجيب عائد بدل ما تروح في الاستهلاك."
+                  data-en="Don't tie yourself to a job waiting month to month for the salary; put your money into an asset that brings a return instead of spending it on consumption.">ما تربطش نفسك بوظيفة تستنى مرتبها شهر بشهر، وحط فلوسك في أصل يجيب عائد بدل ما تروح في الاستهلاك.</span>
+          </p>
+          <p class="price">
+            <span data-ar="السعر وقت النشر (27 ديسمبر 2026):" data-en="Price when posted (27 Dec 2026):">السعر وقت النشر (27 ديسمبر 2026):</span>
+            <b data-ar="120 جنيه" data-en="EGP 120">120 جنيه</b>
+            <span data-ar="— ممكن يتغير، شوف السعر الحالي على أمازون." data-en="— it may change; check the current price on Amazon.">— ممكن يتغير، شوف السعر الحالي على أمازون.</span>
+          </p>
+          <a class="btn" href="https://www.amazon.eg/dp/B0FV8KZP3Q?tag=hrmgroup-21" rel="sponsored nofollow noopener" target="_blank">
+            <span data-ar="شوفه على أمازون مصر" data-en="See it on Amazon Egypt">شوفه على أمازون مصر</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-visual visual-book-2">
+          <span class="v-kicker" data-ar="كتاب في الفكر والإيمان" data-en="Thought &amp; faith book">كتاب في الفكر والإيمان</span>
+          <span class="v-title" data-ar="الوجود والعدم" data-en="Existence and Nothingness">الوجود والعدم</span>
+          <span class="v-sub" data-ar="د. مصطفى محمود" data-en="Dr. Mostafa Mahmoud">د. مصطفى محمود</span>
+        </div>
+        <div class="card-body">
+          <h3 data-ar="«الوجود والعدم» — د. مصطفى محمود" data-en="“Existence and Nothingness” — Dr. Mostafa Mahmoud">«الوجود والعدم» — د. مصطفى محمود</h3>
+          <p class="takeaway">
+            <span class="t-label" data-ar="اللي وصلني منه:" data-en="What reached me from it:">اللي وصلني منه:</span>
+            <span data-ar="كل شيء راجع إلى الله اللي خلق الكون بحكمة، والدنيا اختبار حقيقي من العدم إلى الوجود، وكل إنسان هيتحاسب على عمله."
+                  data-en="Everything returns to God, who created the universe with wisdom; this life is a true test from non-existence to existence, and each person is judged by their deeds.">كل شيء راجع إلى الله اللي خلق الكون بحكمة، والدنيا اختبار حقيقي من العدم إلى الوجود، وكل إنسان هيتحاسب على عمله.</span>
+          </p>
+          <p class="price">
+            <span data-ar="السعر وقت النشر (27 ديسمبر 2026):" data-en="Price when posted (27 Dec 2026):">السعر وقت النشر (27 ديسمبر 2026):</span>
+            <b data-ar="200 جنيه" data-en="EGP 200">200 جنيه</b>
+            <span data-ar="— ممكن يتغير، شوف السعر الحالي على أمازون." data-en="— it may change; check the current price on Amazon.">— ممكن يتغير، شوف السعر الحالي على أمازون.</span>
+          </p>
+          <a class="btn" href="https://www.amazon.eg/dp/9778712476?tag=hrmgroup-21" rel="sponsored nofollow noopener" target="_blank">
+            <span data-ar="شوفه على أمازون مصر" data-en="See it on Amazon Egypt">شوفه على أمازون مصر</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== Section: Tools / أدوات =====
+       To add a future tool: copy the <article class="card"> block below
+       into this grid, same as for books. New sections can follow the
+       same <section> pattern. -->
+  <section aria-labelledby="tools-title">
+    <div class="sec-head"><h2 id="tools-title" data-ar="أدوات" data-en="Tools">أدوات</h2></div>
+    <div class="grid">
+
+      <article class="card">
+        <div class="card-visual visual-tool">
+          <span class="v-kicker" data-ar="أداة مطبخ عملية" data-en="Practical kitchen tool">أداة مطبخ عملية</span>
+          <span class="v-title" data-ar="ميزان مطبخ ديجيتال" data-en="Digital Kitchen Scale">ميزان مطبخ ديجيتال</span>
+          <span class="lcd" aria-hidden="true">0 g</span>
+        </div>
+        <div class="card-body">
+          <h3 data-ar="ميزان مطبخ ديجيتال Portal بشاشة LCD" data-en="Portal Digital Kitchen Scale with LCD Display">ميزان مطبخ ديجيتال Portal بشاشة LCD</h3>
+          <p class="takeaway">
+            <span data-ar="ظبّط مقادير أكلك بالميزان مش بالعين: شاشة LCD واضحة، وبيطرح وزن الطبق قبل ما توزن، فالمقادير تبقى أدق والهدر أقل. مفيد خصوصًا في الحلويات والمخبوزات."
+                  data-en="Get your recipe measures right by weight, not by eye: a clear LCD display, and it subtracts the plate's weight before you weigh, so measures are more accurate and waste is less. Especially handy for desserts and baking.">ظبّط مقادير أكلك بالميزان مش بالعين: شاشة LCD واضحة، وبيطرح وزن الطبق قبل ما توزن، فالمقادير تبقى أدق والهدر أقل. مفيد خصوصًا في الحلويات والمخبوزات.</span>
+          </p>
+          <p class="price">
+            <span data-ar="السعر وقت النشر (27 ديسمبر 2026):" data-en="Price when posted (27 Dec 2026):">السعر وقت النشر (27 ديسمبر 2026):</span>
+            <b data-ar="129.50 جنيه" data-en="EGP 129.50">129.50 جنيه</b>
+            <span data-ar="— ممكن يتغير، شوف السعر الحالي على أمازون." data-en="— it may change; check the current price on Amazon.">— ممكن يتغير، شوف السعر الحالي على أمازون.</span>
+          </p>
+          <a class="btn" href="https://www.amazon.eg/dp/B08P5MP4YC?tag=hrmgroup-21" rel="sponsored nofollow noopener" target="_blank">
+            <span data-ar="شوفه على أمازون مصر" data-en="See it on Amazon Egypt">شوفه على أمازون مصر</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="f-name">HRM Group</p>
+    <p data-ar="الأسعار المكتوبة هنا كانت وقت نشر الترشيح وممكن تتغير في أي وقت؛ السعر النهائي هو اللي هتلاقيه على صفحة المنتج في أمازون مصر. وبصفتي مشارك لأمازون، فإنني أكسب من عمليات الشراء المؤهلة، من غير أي تكلفة إضافية عليك."
+       data-en="Prices shown here were the prices when each pick was posted and may change at any time; the final price is the one on the product page at Amazon Egypt. As an Amazon Associate, I earn from qualifying purchases, at no extra cost to you.">الأسعار المكتوبة هنا كانت وقت نشر الترشيح وممكن تتغير في أي وقت؛ السعر النهائي هو اللي هتلاقيه على صفحة المنتج في أمازون مصر. وبصفتي مشارك لأمازون، فإنني أكسب من عمليات الشراء المؤهلة، من غير أي تكلفة إضافية عليك.</p>
+    <a href="https://www.hrmgroupco.com/" data-ar="ارجع لموقع HRM Group" data-en="Back to the HRM Group website">ارجع لموقع HRM Group</a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var lang = "ar";
+  var btn = document.getElementById("langToggle");
+  var titles = {
+    ar: "كتب وأدوات بنرشحها | HRM Group",
+    en: "Books & Tools We Recommend | HRM Group"
+  };
+  function apply(next) {
+    lang = next;
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+    document.title = titles[lang];
+    var nodes = document.querySelectorAll("[data-ar]");
+    for (var i = 0; i < nodes.length; i++) {
+      var text = nodes[i].getAttribute("data-" + lang);
+      if (text !== null) nodes[i].textContent = text;
+    }
+    btn.textContent = lang === "ar" ? "English" : "العربية";
+    btn.setAttribute("aria-label", lang === "ar" ? "Switch to English" : "التبديل إلى العربية");
+  }
+  btn.addEventListener("click", function () {
+    apply(lang === "ar" ? "en" : "ar");
+  });
+})();
+</script>
+</body>
+</html>
