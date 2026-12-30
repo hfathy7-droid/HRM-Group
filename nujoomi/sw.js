@@ -1,7 +1,7 @@
 // «نجومي» offline service worker — precaches the whole program (app, font,
 // icons and all 199 voice clips) so it works without internet after the
 // first load. Bump happens automatically: the cache name carries a build hash.
-const CACHE = "nujoomi-text-chunks-fdea2647";
+const CACHE = "nujoomi-text-chunks-9e07f894";
 const PRECACHE = ["./", "./index.html", "./app.js", "./audio-data-1.js", "./audio-data-2.js", "./audio-data-3.js", "./audio-data-4.js", "./audio-data-5.js", "./audio-data-6.js", "./audio-data-7.js", "./audio-data-8.js", "./app.css", "./manifest.webmanifest", "./privacy.html"];
 self.addEventListener("install", (event) => {
   event.waitUntil(
